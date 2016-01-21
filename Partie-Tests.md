@@ -18,7 +18,9 @@ Le répertoire organizer/doc contient un lien vers la documentation officielle d
 
 ### Outils ###
 Le répertoire organizer/tests/utils/ contient un script sh qui génère un script de test python dans le répertoire d'où on l'execute.
+
 *Par exemple*
+
 `pwd`
 `.../organizer/tests`
 `./utils/generate_test.sh class_x`
