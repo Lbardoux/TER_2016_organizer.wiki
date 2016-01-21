@@ -22,8 +22,11 @@ Le répertoire organizer/tests/utils/ contient un script sh qui génère un scri
 *Par exemple*
 
 `pwd`
+
 `.../organizer/tests`
+
 `./utils/generate_test.sh class_x`
+
 
 On obtient alors un template de test pour la class_x.
 Cette unique argument est juste là pour le nommage, il est obligatoire et n'a aucun autre impact.
