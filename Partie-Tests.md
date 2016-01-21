@@ -1,4 +1,4 @@
-# TESTING PART #
+# Partie Tests #
 ## Tests unitaires ##
 ### Introduction ###
 Pour pouvoir tester notre projet au fur et à mesure, nous allons procéder à des tests unitaires en cours de sprint.
