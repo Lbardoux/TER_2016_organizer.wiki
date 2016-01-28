@@ -3,11 +3,6 @@
 ### Introduction ###
 Pour pouvoir tester notre projet au fur et à mesure, nous allons procéder à des tests unitaires en cours de sprint.
 
-### Procédure ###
-L'idée est qu'un développeur teste le travail de l'autre en se basant sur la documentation uniquement.
-Cela encourage la communication en cas de problèmes, et offre un point de vue différent sur un même bout de code.
-Attention, il ne faut pas modifier le code que l'on teste dans son coin, mais en parler avec l'auteur (apprentissage, correctifs, progression, tout ça).
-
 
 ### Répertoire ###
 Les fichiers de tests python sont rangés dans organizer/tests.
@@ -35,5 +30,5 @@ Il reste alors à écrire et documenter les tests.
 
 
 ### Lancement ###
-Pour lancer les tests à la suite, il suffit de lancer le script **organizer/test.sh**.
+Pour lancer les tests à la suite, il suffit de lancer  **make test** dans le repertoire organizer/.
 Un compte rendu apparaîtra alors à l'écran.
